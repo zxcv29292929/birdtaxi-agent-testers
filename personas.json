@@ -473,5 +473,41 @@
       "font_scale": 1,
       "theme": "light"
     }
+  },
+  {
+    "id": "hktaxi-pax-normal",
+    "platform": "android",
+    "profile": "香港乘客，35 歲，趕時間，熟手機，正常字體淺色模式。",
+    "goal": "完整叫一次車：輸入上落車地點、睇車資、落單、睇等車頁、取消訂單、睇記錄，報告任何卡住或講法唔一致。",
+    "locale": "zh-HK",
+    "geo": [
+      22.3193,
+      114.1694
+    ],
+    "device": {
+      "name": "Typical phone, Android 13",
+      "profile": "Pixel 6",
+      "android_api": 33,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hktaxi-pax-largetext",
+    "platform": "android",
+    "profile": "香港長者乘客，70 歲，用最大字體同深色模式，睇字慢。",
+    "goal": "用最大字體叫車，重點報告文字被切、按鈕太細、鍵盤遮擋、深色模式對比度。",
+    "locale": "zh-HK",
+    "geo": [
+      22.3193,
+      114.1694
+    ],
+    "device": {
+      "name": "Mid-range phone, Android 13, largest text",
+      "profile": "Pixel 6",
+      "android_api": 33,
+      "font_scale": 2,
+      "theme": "dark"
+    }
   }
 ]
