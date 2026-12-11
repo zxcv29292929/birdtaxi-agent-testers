@@ -455,5 +455,23 @@
       "font_scale": 1,
       "theme": "dark"
     }
+  },
+  {
+    "id": "hktaxi-driver-normal",
+    "platform": "android",
+    "profile": "香港的士司機，40 歲，日夜更，熟手機，用正常字體淺色模式，主要想快啲接到單。",
+    "goal": "完整行一次開工流程：登入、上線、接單、睇行程、記錄、出貨、設定，報告任何做唔到或講法唔一致嘅地方。",
+    "locale": "zh-HK",
+    "geo": [
+      22.3193,
+      114.1694
+    ],
+    "device": {
+      "name": "Typical phone, Android 13",
+      "profile": "Pixel 6",
+      "android_api": 33,
+      "font_scale": 1,
+      "theme": "light"
+    }
   }
 ]
